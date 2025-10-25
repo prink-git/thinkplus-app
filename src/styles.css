@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-purple-600 to-pink-500 text-white min-h-screen;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.button {
+  @apply bg-gradient-to-r from-pink-500 to-purple-600 text-white px-6 py-3 rounded-full shadow-lg transition-transform transform hover:scale-105 hover:shadow-2xl;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
