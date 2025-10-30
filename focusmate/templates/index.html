@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusMate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <div class="card" id="timer-card">
+        <p id="quote">Loading motivational quote...</p>
+        <div id="timer-display">25:00</div>
+        <div id="hourglass-container">
+            <div class="hourglass">
+                <div class="sand"></div>
+            </div>
+        </div>
+        <div id="controls">
+            <button onclick="startFocus()">Focus</button>
+            <button onclick="startShortBreak()">Short Break</button>
+            <button onclick="startLongBreak()">Long Break</button>
+            <button id="theme-toggle">Toggle Dark/Light</button>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
